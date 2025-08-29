@@ -2,7 +2,11 @@
 
 # dependencies
 node_modules/
-
+.clinerules
+.github
+.kilocode
+.roo
+.vscode
 # Expo
 .expo/
 dist/

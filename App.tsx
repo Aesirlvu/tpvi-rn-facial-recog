@@ -4,18 +4,17 @@ import { createStackNavigator } from '@react-navigation/stack';
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet } from 'react-native';
 
-// Import screens
 import {
   HomeScreen,
   CuilInputScreen,
   CameraRegisterScreen,
   FacialRecognitionScreen,
+  ProductManagementScreen,
+  ProductScannerScreen,
 } from './src/screens';
 
-// Navigation types
 import { RootStackParamList } from './src/types';
 
-// Create stack navigator
 const Stack = createStackNavigator<RootStackParamList>();
 
 export default function App() {
@@ -25,13 +24,15 @@ export default function App() {
       <Stack.Navigator
         initialRouteName="Home"
         screenOptions={{
-          headerShown: false, // We'll handle headers in individual screens
+          headerShown: false,
         }}
       >
         <Stack.Screen name="Home" component={HomeScreen} />
         <Stack.Screen name="CuilInput" component={CuilInputScreen} />
         <Stack.Screen name="CameraRegister" component={CameraRegisterScreen} />
         <Stack.Screen name="FacialRecognition" component={FacialRecognitionScreen} />
+        <Stack.Screen name="ProductManagement" component={ProductManagementScreen} />
+        <Stack.Screen name="ProductScanner" component={ProductScannerScreen} />
       </Stack.Navigator>
     </NavigationContainer>
   );

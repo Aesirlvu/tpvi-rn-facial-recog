@@ -15,10 +15,33 @@ export interface ApiResponse<T> {
   error?: string;
 }
 
+// Product Management Interfaces
+export interface Product {
+  id: string;
+  barcode: string;
+  name: string;
+  description?: string;
+  price?: number;
+}
+
+export interface BarcodeScannerProps {
+  onBarcodeScanned: (barcode: string) => void;
+  onCancel: () => void;
+  style?: any;
+}
+
+export interface ProductFormData {
+  name: string;
+  description?: string;
+  price?: string;
+}
+
 // Navigation Types
 export type RootStackParamList = {
   Home: undefined;
   CuilInput: undefined;
   CameraRegister: { cuil: string };
   FacialRecognition: undefined;
+  ProductManagement: undefined;
+  ProductScanner: { existingProduct?: Product };
 };

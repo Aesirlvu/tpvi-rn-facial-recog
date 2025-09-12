@@ -9,11 +9,9 @@ export class FacialRecognitionAPI {
     imageUri: string
   ): Promise<ApiResponse<User>> {
     try {
-      // Convert image URI to blob
       const response = await fetch(imageUri);
       const blob = await response.blob();
 
-      // Create FormData
       const formData = new FormData();
       formData.append("cuil", cuil);
       formData.append("image", blob, "face.jpg");
@@ -40,11 +38,9 @@ export class FacialRecognitionAPI {
 
   static async recognizeFace(imageUri: string): Promise<ApiResponse<User>> {
     try {
-      // Convert image URI to blob
       const response = await fetch(imageUri);
       const blob = await response.blob();
 
-      // Create FormData
       const formData = new FormData();
       formData.append("image", blob, "face.jpg");
 

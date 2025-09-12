@@ -22,6 +22,10 @@ const HomeScreen: React.FC = () => {
         navigation.navigate('FacialRecognition');
     };
 
+    const handleProductManagement = () => {
+        navigation.navigate('ProductManagement');
+    };
+
     return (
         <View style={styles.container}>
             <View style={styles.content}>
@@ -35,6 +39,10 @@ const HomeScreen: React.FC = () => {
 
                     <TouchableOpacity style={styles.loginButton} onPress={handleRecognize}>
                         <Text style={styles.loginButtonText}>Reconocer</Text>
+                    </TouchableOpacity>
+
+                    <TouchableOpacity style={styles.productButton} onPress={handleProductManagement}>
+                        <Text style={styles.productButtonText}>Gestión de Productos</Text>
                     </TouchableOpacity>
                 </View>
             </View>
@@ -92,6 +100,18 @@ const styles = StyleSheet.create({
     },
     loginButtonText: {
         color: '#333',
+        fontSize: 16,
+        fontWeight: '600',
+    },
+    productButton: {
+        backgroundColor: '#4CAF50',
+        borderRadius: 8,
+        padding: 15,
+        alignItems: 'center',
+        width: '100%',
+    },
+    productButtonText: {
+        color: '#fff',
         fontSize: 16,
         fontWeight: '600',
     },

@@ -9,9 +9,9 @@ import {
 } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { StackNavigationProp } from '@react-navigation/stack';
-import Camera from '../components/Camera';
-import { FacialRecognitionAPI } from '../services/api';
-import { RootStackParamList } from '../types';
+import Camera from '../../src/components/Camera';
+import { FacialRecognitionAPI } from '../../src/services/api';
+import { RootStackParamList } from '../../src/types';
 
 type FacialRecognitionScreenNavigationProp = StackNavigationProp<RootStackParamList, 'FacialRecognition'>;
 

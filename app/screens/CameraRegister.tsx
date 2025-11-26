@@ -9,9 +9,9 @@ import {
 } from 'react-native';
 import { useNavigation, useRoute, RouteProp } from '@react-navigation/native';
 import { StackNavigationProp } from '@react-navigation/stack';
-import Camera from '../components/Camera';
-import { FacialRecognitionAPI } from '../services/api';
-import { RootStackParamList } from '../types';
+import Camera from '../../src/components/Camera';
+import { FacialRecognitionAPI } from '../../src/services/api';
+import { RootStackParamList } from '../../src/types';
 
 type CameraRegisterScreenNavigationProp = StackNavigationProp<RootStackParamList, 'CameraRegister'>;
 type CameraRegisterScreenRouteProp = RouteProp<RootStackParamList, 'CameraRegister'>;

@@ -8,7 +8,7 @@
       "@/types/*": ["src/types/*"],
       "@/services/*": ["src/services/*"],
       "@/utils/*": ["src/utils/*"],
-      "@/screens/*": ["src/screens/*"],
+      "@/screens/*": ["app/screens/*"],
       "@/components/*": ["src/components/*"]
     }
   }

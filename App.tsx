@@ -10,7 +10,7 @@ import {
   CuilInputScreen,
   CameraRegisterScreen,
   FacialRecognitionScreen,
-} from './src/screens';
+} from './app/screens';
 
 // Navigation types
 import { RootStackParamList } from './src/types';
